@@ -7,9 +7,9 @@ export const Route = createFileRoute("/text-tools")({
   component: Page,
   head: () =>
     seo({
-      title: "Text Tools",
+      title: "Text Calculator Tools",
       description: "Word counting and text analysis tools that run in your browser.",
-      path: "/text-tools",
+      path: "/text- Calculator tools",
     }),
 });
 

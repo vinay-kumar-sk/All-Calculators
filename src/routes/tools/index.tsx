@@ -8,7 +8,7 @@ export const Route = createFileRoute("/tools/")({
   head: () =>
     seo({
       title: "All Tools",
-      description: "Browse every ToolBox calculator and utility. Search by name, category or keyword.",
+      description: "Browse every Vinphoenix calculator and utility. Search by name, category or keyword.",
       path: "/tools",
     }),
 });
@@ -17,7 +17,7 @@ function AllToolsPage() {
   return (
     <ToolsGrid
       title="All tools"
-      description="Every calculator and utility in ToolBox, in one list. Search or filter by category."
+      description="Every calculator and utility in Vinphoenix, in one list. Search or filter by category."
       tools={TOOLS}
       showSearch
       showFilters

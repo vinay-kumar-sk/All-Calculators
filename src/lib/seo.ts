@@ -1,4 +1,4 @@
-const SITE = "ToolBox";
+const SITE = "All Calculators";
 const TAGLINE = "Useful Tools. One Simple Place.";
 
 export function seo({

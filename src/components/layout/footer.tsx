@@ -35,14 +35,14 @@ export function Footer() {
           <p className="text-sm font-medium">Contact</p>
           <a
             href="mailto:vinphoenixofficial@gmail.com"
-            className="mt-3 inline-block text-sm text-muted-foreground hover:text-foreground"
+            className="mt-3 inline-block text-sm font-medium tracking-wide text-muted-foreground hover:text-foreground"
           >
             vinphoenixofficial@gmail.com
           </a>
         </div>
       </div>
       <div className="border-t border-border px-4 py-4 text-center text-sm text-muted-foreground">
-        © 2026 ToolBox. All rights reserved.
+        © 2026 All Calculators. All rights reserved.
       </div>
     </footer>
   );

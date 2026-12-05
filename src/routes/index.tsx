@@ -12,9 +12,9 @@ export const Route = createFileRoute("/")({
   component: Home,
   head: () =>
     seo({
-      title: "ToolBox — Useful Tools. One Simple Place.",
+      title: "All Calculators — Useful Calculators. One Simple Place.",
       description:
-        "Simple, fast and useful online tools for everyday life, education, money, business, travel and more.",
+        "Simple, fast and useful online calculators for everyday life, education, money, business, travel and more.",
       path: "/",
     }),
 });
@@ -26,12 +26,12 @@ function Home() {
   return (
     <div className="mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-16">
       <section className="max-w-3xl">
-        <p className="text-sm font-medium uppercase tracking-wide text-primary">ToolBox</p>
+        <p className="text-sm font-medium uppercase tracking-wide text-primary">Calculators</p>
         <h1 className="mt-3 font-display text-4xl font-medium tracking-tight sm:text-6xl">
-          Useful Tools. One Simple Place.
+          Useful Calculators. One Simple Place.
         </h1>
         <p className="mt-5 max-w-2xl text-lg text-muted-foreground">
-          Simple, fast and useful online tools for everyday life, education, money, business,
+          Simple, fast and useful online Calculators for everyday life, education, money, business,
           travel and more.
         </p>
         <div className="mt-8">
@@ -43,9 +43,9 @@ function Home() {
 
       <section className="mt-16">
         <div className="flex items-end justify-between gap-4">
-          <h2 className="font-display text-3xl font-medium tracking-tight">Popular tools</h2>
+          <h2 className="font-display text-3xl font-medium tracking-tight">Popular calculators</h2>
           <Link to="/tools" className="hidden items-center gap-1 text-sm font-medium text-primary sm:inline-flex">
-            All tools
+            All Calculators
             <ArrowRight className="size-4" />
           </Link>
         </div>
@@ -77,9 +77,9 @@ function Home() {
       <section className="mt-16 rounded-xl bg-card px-6 py-8 shadow-[var(--shadow-border)] sm:px-8">
         <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
           <div>
-            <h2 className="text-xl font-semibold">Keep your go-to tools close</h2>
+            <h2 className="text-xl font-semibold">Keep your go-to Calculators close</h2>
             <p className="mt-1 text-sm text-muted-foreground">
-              Tap the heart on any tool. Favorites stay on this device — no account needed.
+              Tap the heart on any calculator. Favorites stay on this device — no account needed.
             </p>
           </div>
           <Link

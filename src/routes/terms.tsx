@@ -6,7 +6,7 @@ export const Route = createFileRoute("/terms")({
   head: () =>
     seo({
       title: "Terms of Use",
-      description: "Terms for using ToolBox calculators and utilities.",
+      description: "Terms for using calculators and utilities.",
       path: "/terms",
     }),
 });
@@ -18,7 +18,7 @@ function Page() {
       <p className="mt-4 text-sm text-muted-foreground">Last updated: 25 September 2026</p>
       <div className="mt-8 space-y-6 text-muted-foreground">
         <p>
-          ToolBox provides free, informational calculators and utilities. By using the site you
+          Vinphoenix provides free, informational calculators and utilities. By using the site you
           agree to these terms.
         </p>
         <h2 className="text-lg font-semibold text-foreground">Informational estimates only</h2>
@@ -31,11 +31,11 @@ function Page() {
         </ul>
         <h2 className="text-lg font-semibold text-foreground">No professional relationship</h2>
         <p>
-          Using ToolBox does not create an advisor, accountant, lawyer or clinician relationship.
+          Using Calculators does not create an advisor, accountant, lawyer or clinician relationship.
         </p>
         <h2 className="text-lg font-semibold text-foreground">Acceptable use</h2>
         <p>
-          Do not misuse the site, attempt to disrupt it, or use it to break the law. Tools must not
+          Do not misuse the site, attempt to disrupt it, or use it to break the law. Calculators Tools must not
           be used as the sole basis for high-stakes decisions.
         </p>
         <h2 className="text-lg font-semibold text-foreground">Availability</h2>
@@ -45,7 +45,7 @@ function Page() {
         </p>
         <h2 className="text-lg font-semibold text-foreground">Contact</h2>
         <p>
-          <a className="text-primary" href="mailto:vinphoenixofficial@gmail.com">
+          <a className="font-sans font-semibold tracking-wide text-primary" href="mailto:vinphoenixofficial@gmail.com">
             vinphoenixofficial@gmail.com
           </a>
         </p>

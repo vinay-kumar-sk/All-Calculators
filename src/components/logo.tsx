@@ -2,7 +2,11 @@ import { Link } from "@tanstack/react-router";
 
 export function Logo({ compact = false }: { compact?: boolean }) {
   return (
-    <Link to="/" className="flex items-center gap-2.5 text-foreground" aria-label="ToolBox home">
+    <Link
+      to="/"
+      className="flex items-center gap-2.5 text-foreground"
+      aria-label="All Calculators home"
+    >
       <svg
         width="32"
         height="32"
@@ -11,13 +15,49 @@ export function Logo({ compact = false }: { compact?: boolean }) {
         className="size-8 shrink-0"
       >
         <rect width="32" height="32" rx="8" className="fill-primary" />
-        <path
-          d="M10 18.2h12v6.3H10zm2.4-4.6h2.2V16h5.2v-2.4h2.2v4.2H12.4z"
+
+        {/* Calculator body */}
+        <rect
+          x="9"
+          y="6.5"
+          width="14"
+          height="19"
+          rx="2.5"
           className="fill-primary-foreground"
         />
+
+        {/* Calculator screen */}
+        <rect
+          x="11.5"
+          y="9"
+          width="9"
+          height="4"
+          rx="1"
+          className="fill-primary"
+        />
+
+        {/* Calculator buttons */}
+        <circle cx="12.5" cy="16.5" r="1.2" className="fill-primary" />
+        <circle cx="16" cy="16.5" r="1.2" className="fill-primary" />
+        <circle cx="19.5" cy="16.5" r="1.2" className="fill-primary" />
+
+        <circle cx="12.5" cy="20.5" r="1.2" className="fill-primary" />
+        <circle cx="16" cy="20.5" r="1.2" className="fill-primary" />
+
+        <rect
+          x="18.3"
+          y="19.3"
+          width="2.4"
+          height="2.4"
+          rx="0.6"
+          className="fill-primary"
+        />
       </svg>
+
       {compact ? null : (
-        <span className="font-display text-xl font-medium tracking-tight">ToolBox</span>
+        <span className="font-display text-xl font-medium tracking-tight">
+          All Calculators
+        </span>
       )}
     </Link>
   );

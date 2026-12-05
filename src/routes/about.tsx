@@ -6,7 +6,7 @@ export const Route = createFileRoute("/about")({
   head: () =>
     seo({
       title: "About",
-      description: "ToolBox is a collection of simple online utilities designed to make everyday calculations and tasks easier.",
+      description: "Calculators is a collection of simple online utilities designed to make everyday calculations and tasks easier.",
       path: "/about",
     }),
 });
@@ -14,9 +14,9 @@ export const Route = createFileRoute("/about")({
 function Page() {
   return (
     <article className="mx-auto max-w-2xl px-4 py-12 sm:py-16">
-      <h1 className="font-display text-4xl font-medium tracking-tight">About ToolBox</h1>
+      <h1 className="font-display text-4xl font-medium tracking-tight">About Calculators</h1>
       <p className="mt-5 text-muted-foreground">
-        ToolBox is a collection of simple online utilities designed to make everyday calculations and
+        Calculators is a collection of simple online utilities designed to make everyday calculations and
         tasks easier. Open a tool, enter values, and get a result immediately — no account required.
       </p>
       <h2 className="mt-10 text-xl font-semibold">What we care about</h2>

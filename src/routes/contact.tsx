@@ -28,12 +28,15 @@ function Page() {
 
   return (
     <div className="mx-auto max-w-xl px-4 py-12 sm:py-16">
-      <h1 className="font-display text-4xl font-medium tracking-tight">Contact ToolBox</h1>
+      <h1 className="font-display text-4xl font-medium tracking-tight">Contact Vinphoenix</h1>
       <p className="mt-4 text-muted-foreground">
         For questions, suggestions, bug reports or feedback, contact{" "}
-        <a className="font-medium text-primary" href={`mailto:${EMAIL}`}>
-          {EMAIL}
-        </a>
+        <a
+  className="font-sans font-semibold tracking-wide text-primary"
+  href={`mailto:${EMAIL}`}
+>
+  {EMAIL}
+</a>
         .
       </p>
       <form
@@ -60,8 +63,7 @@ function Page() {
           Email ToolBox
         </Button>
         <p className="text-sm text-muted-foreground">
-          This form opens your email app with a pre-filled message. A server-side email service is
-          not configured, so nothing is sent through ToolBox itself.
+          Your email app will open with your message pre-filled. Direct email submission is not currently available.
         </p>
       </form>
     </div>
