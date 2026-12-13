@@ -14,8 +14,15 @@ export const Route = createFileRoute("/")({
     seo({
       title: "All Calculators — Useful Calculators. One Simple Place.",
       description:
-        "Simple, fast and useful online calculators for everyday life, education, money, business, travel and more.",
+        "Free online calculators for percentages, age, unit conversion, EMI, GST, BMI, discounts, education, finance and everyday calculations. Fast, simple and useful tools in one place.",
       path: "/",
+      structuredData: {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        name: "All Calculators",
+        url: "https://www.allcalculators.website/",
+        description: "Free online calculators and useful everyday tools in one simple place.",
+      },
     }),
 });
 

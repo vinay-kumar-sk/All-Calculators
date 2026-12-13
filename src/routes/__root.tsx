@@ -14,14 +14,14 @@ export const Route = createRootRoute({
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "ToolBox — Useful Tools. One Simple Place." },
+      { title: "All Calculators — Useful Calculators. One Simple Place." },
       {
         name: "description",
         content:
           "Simple, fast and useful online tools for everyday life, education, money, business, travel and more.",
       },
       { name: "theme-color", content: "#1F6B57" },
-      { name: "application-name", content: "ToolBox" },
+      { name: "application-name", content: "All Calculators" },
     ],
     links: [
       { rel: "icon", type: "image/svg+xml", href: "/favicon.svg" },
