@@ -44,10 +44,27 @@ export const Route = createRootRoute({
 function RootComponent() {
   return (
     <html lang="en" suppressHydrationWarning className="antialiased">
-      <head>
-        <HeadContent />
-        <script dangerouslySetInnerHTML={{ __html: THEME_SCRIPT }} />
-      </head>
+ <head>
+  <HeadContent />
+
+  {/* Google Analytics */}
+  <script
+    async
+    src="https://www.googletagmanager.com/gtag/js?id=G-PNVLBXYDG0"
+  />
+  <script
+    dangerouslySetInnerHTML={{
+      __html: `
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){window.dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-PNVLBXYDG0');
+      `,
+    }}
+  />
+
+  <script dangerouslySetInnerHTML={{ __html: THEME_SCRIPT }} />
+</head>
       <body>
         <PreviewHostBridge />
         <AuthProvider>
