@@ -36,7 +36,7 @@ function Page() {
     const e = parseNumber(efficiency);
     const p = parseNumber(price);
     if (d === null) return setError("Please enter a valid distance.");
-    if (e === null) return setError("Please enter a valid fuel efficiency.");
+    if (e === null) return setError("Please enter a valid vehicle mileage.");
     if (p === null) return setError("Please enter a valid fuel price.");
     try {
       setResult(calculateFuelCost(d, e, p, dUnit, eUnit));
@@ -70,10 +70,10 @@ function Page() {
             />
           </div>
           <div className="grid gap-5 sm:grid-cols-2">
-            <InputField id="eff" label="Fuel efficiency" value={efficiency} onChange={setEfficiency} inputMode="decimal" />
+            <InputField id="eff" label="Vehicle mileage" value={efficiency} onChange={setEfficiency} inputMode="decimal" />
             <SelectField
               id="eu"
-              label="Efficiency unit"
+              label="Mileage unit"
               value={eUnit}
               onChange={(v) => setEUnit(v as EfficiencyUnit)}
               options={[
